@@ -8371,11 +8371,6 @@ public class ActivityManagerService extends IActivityManager.Stub
     }
 
     @Override
-    public void startConfirmDeviceCredentialIntent(Intent intent, Bundle options) {
-        mAtmInternal.startConfirmDeviceCredentialIntent(intent, options);
-    }
-
-    @Override
     public void stopAppSwitches() {
         mActivityTaskManager.stopAppSwitches();
     }
